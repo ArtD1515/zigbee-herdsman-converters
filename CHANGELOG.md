@@ -1,5 +1,24 @@
 # Changelog
 
+## [26.141.0](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.140.0...v26.141.0) (2026-12-06)
+
+
+### Features
+
+* **add:** DIM002 ([#14046](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14046)) ([780619f](https://github.com/Koenkk/zigbee-herdsman-converters/commit/780619f47ae61cb6ee181a51edff63ceb76d160a))
+* Aqara LB-L13D and LB-L15D: expose custom lighting patterns ([#14043](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14043)) ([8cef177](https://github.com/Koenkk/zigbee-herdsman-converters/commit/8cef177e9c36c3e23d49ae8d8647bcdc2e4eb815))
+* Aqara LB-L18D: expose zone colors, built-in scenes, music mode and fade durations ([#14015](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14015)) ([3d625b2](https://github.com/Koenkk/zigbee-herdsman-converters/commit/3d625b220815e9a6f0f06690899502b41925c9d6))
+* Definition generator: generate m.battery based on available attributes ([#13651](https://github.com/Koenkk/zigbee-herdsman-converters/issues/13651)) ([8859089](https://github.com/Koenkk/zigbee-herdsman-converters/commit/88590898880bc96c62bfa4c663f61c33e11b96a5))
+* lights with color temperature: expose `dim_to_warm` ([#13104](https://github.com/Koenkk/zigbee-herdsman-converters/issues/13104)) ([da28bc1](https://github.com/Koenkk/zigbee-herdsman-converters/commit/da28bc1efe4e2db249364b79e35a71a13d676ead))
+* Salus SQ610RFNH and KL08RF: expose thermostat settings and wiring centre zones ([#14041](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14041)) ([952d036](https://github.com/Koenkk/zigbee-herdsman-converters/commit/952d0369d98783529bd8c657ba4247dc38d66fe6))
+
+
+### Bug Fixes
+
+* Excellux DTS1XM9: report freshwater and seawater mode correctly ([#14048](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14048)) ([57740aa](https://github.com/Koenkk/zigbee-herdsman-converters/commit/57740aa2913a7886af9265aac099e6ff652a32ad))
+* **ignore:** bump @types/node from 26.6.10 to 26.6.11 in the minor-patch group ([#14049](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14049)) ([3c4f6bd](https://github.com/Koenkk/zigbee-herdsman-converters/commit/3c4f6bd96308cebdb56ee661d010745c1fb79650))
+* TERNCY WS01, WS07-D3, SD01 and LS01: fix switch mode, battery and on/off reporting, and button actions ([#14047](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14047)) ([e89a25a](https://github.com/Koenkk/zigbee-herdsman-converters/commit/e89a25aa2172fc63b57a1565ef6931c4aff34613))
+
 ## [26.140.0](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.139.0...v26.140.0) (2026-12-05)
 
 
